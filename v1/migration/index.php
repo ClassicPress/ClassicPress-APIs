@@ -7,8 +7,8 @@ header( 'Content-Type: application/json' );
 
 // ClassicPress build info. See:
 // https://github.com/ClassyBot/ClassicPress-v2-nightly/releases
-$build_version = '2.7.4';
-$build_date = '20261021';
+$build_version = '2.8.0';
+$build_date = '20261209';
 
 $version = "$build_version+migration.$build_date";
 $build_url = 'https://github.com/ClassyBot/ClassicPress-v2-nightly'
